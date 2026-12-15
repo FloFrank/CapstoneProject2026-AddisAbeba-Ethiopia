@@ -1,3 +1,8 @@
+credentials_local.py
+credentials_local_shareKEY.py
+.DS_Store
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
