@@ -1,0 +1,1 @@
+SML.di(`./b7OlebAu4X.js`,import.meta.url,`b7OlebAu4X`),SML.di(`./mUBN5gW67c.js`,import.meta.url,`mUBN5gW67c`),SML.dm(`D-Fs7on2hh`,[`b7OlebAu4X`,`mUBN5gW67c`],async()=>{function e(){return document.querySelector(`shreddit-app`)?.getAttribute(`devicetype`)??void 0}return Object.defineProperty({g:e},Symbol.toStringTag,{value:`Module`})});

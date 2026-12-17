@@ -1,0 +1,101 @@
+SML.di(`./CRb6sXWfZK.js`,import.meta.url,`CRb6sXWfZK`),SML.di(`./YlnDNBFl40.js`,import.meta.url,`YlnDNBFl40`),SML.di(`./CrtnQyDoqN.js`,import.meta.url,`CrtnQyDoqN`),SML.dm(`3UXZKCNuLx`,[`CRb6sXWfZK`,`YlnDNBFl40`,`CrtnQyDoqN`],async(e,t,n)=>{let r=JSON.stringify({event:`command`,func:`pauseVideo`,args:[]}),i=JSON.stringify({method:`pause`}),a=.5,o=class extends e.s{constructor(...e){super(...e),this.html=``,this.providerName=``,this.mounted=!1,this.hasActivatedYouTubePlayer=!1,this.playbackObserverIntersectionCallback=e=>{e.forEach(e=>{(!e.isIntersecting||e.intersectionRatio<a)&&this.pausePlayback()})},this.handleYouTubeActivation=()=>{this.hasActivatedYouTubePlayer=!0},this.loadObserverIntersectionCallback=e=>{if(!this.mounted){if(!e.some(e=>e.isIntersecting)){this.teardownOverlayRevealObserver();return}if(this.isEmbedBehindUnrevealedOverlay()){this.markEmbedLoadDeferredBehindOverlay(),this.ensureOverlayRevealObservers();return}this.teardownOverlayRevealObserver(),this.disableLoadObserver(),this.setupEmbed()}}}static get styles(){return[t.jd,t.Md(`lite-youtube {
+  background-color: #000;
+  position: relative;
+  display: block;
+  contain: content;
+  background-position: center center;
+  background-size: cover;
+  cursor: pointer;
+  max-width: 720px;
+}
+/* gradient */
+lite-youtube::before {
+  content: attr(data-title);
+  display: block;
+  position: absolute;
+  top: 0;
+  /* Pixel-perfect port of YT's gradient PNG, using https://github.com/bluesmoon/pngtocss plus optimizations */
+  background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.67) 0%, rgba(0, 0, 0, 0.54) 14%, rgba(0, 0, 0, 0.15) 54%, rgba(0, 0, 0, 0.05) 72%, rgba(0, 0, 0, 0) 94%);
+  height: 99px;
+  width: 100%;
+  font-family: "YouTube Noto", Roboto, Arial, Helvetica, sans-serif;
+  color: hsl(0, 0%, 93.33%);
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
+  font-size: 18px;
+  padding: 25px 20px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+}
+lite-youtube:hover::before {
+  color: white;
+}
+/* responsive iframe with a 16:9 aspect ratio
+    thanks https://css-tricks.com/responsive-iframes/
+*/
+lite-youtube::after {
+  content: "";
+  display: block;
+  padding-bottom: calc(100% / (16 / 9));
+}
+lite-youtube > iframe {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: 0;
+}
+/* play button */
+lite-youtube > .lyt-playbtn {
+  display: block;
+  /* Make the button element cover the whole area for a large hover/click target… */
+  width: 100%;
+  height: 100%;
+  /* …but visually it's still the same size */
+  background: no-repeat center / 68px 48px;
+  /* YT's actual play button svg */
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="red"/><path d="M45 24 27 14v20" fill="white"/></svg>');
+  position: absolute;
+  cursor: pointer;
+  z-index: 1;
+  filter: grayscale(100%);
+  transition: filter 0.1s cubic-bezier(0, 0, 0.2, 1);
+  border: 0;
+}
+lite-youtube:hover > .lyt-playbtn,
+lite-youtube .lyt-playbtn:focus {
+  filter: none;
+}
+/* Post-click styles */
+lite-youtube.lyt-activated {
+  cursor: unset;
+}
+lite-youtube.lyt-activated::before,
+lite-youtube.lyt-activated > .lyt-playbtn {
+  opacity: 0;
+  pointer-events: none;
+}
+.lyt-visually-hidden {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+:host {
+  display: block;
+  height: 100%;
+}
+iframe {
+  position: static !important;
+  width: 100%;
+  height: 100%;
+}
+lite-youtube > iframe {
+  position: absolute !important;
+}
+`)]}render(){return e.x` ${this.content} `}setupLoadObserver(){this.loadObserver=new IntersectionObserver(this.loadObserverIntersectionCallback,{rootMargin:`200px`}),this.loadObserver.observe(this)}setupPlaybackObserver(){this.playbackObserver=new IntersectionObserver(this.playbackObserverIntersectionCallback,{rootMargin:`0px`,threshold:a}),this.playbackObserver.observe(this)}disableLoadObserver(){this.loadObserver&&(this.loadObserver.unobserve(this),this.loadObserver.disconnect(),this.loadObserver=void 0)}disablePlaybackObserver(){this.playbackObserver&&(this.playbackObserver.unobserve(this),this.playbackObserver.disconnect(),this.playbackObserver=void 0)}disableObservers(){this.disableLoadObserver(),this.disablePlaybackObserver()}connectedCallback(){super.connectedCallback(),!(this.loadObserver||this.mounted)&&requestAnimationFrame(()=>{this.loadObserver||this.mounted||!this.isConnected||this.setupLoadObserver()})}disconnectedCallback(){super.disconnectedCallback(),this.teardownOverlayRevealObserver(),this.disableObservers(),this.hasActivatedYouTubePlayer=!1,this.removeAttribute(n.S),this.removeAttribute(n.e),this.providerName===`YouTube`&&this.liteYoutubeElement&&(this.liteYoutubeElement.querySelector(`iframe`)?.remove(),this.liteYoutubeElement.classList.remove(`lyt-activated`)),this.mounted=!1,this.content=void 0}setupEmbed(){this.mounted=!0,this.removeAttribute(n.S),this.removeAttribute(n.e);let e;if(this.providerName===`YouTube`){let t=n.f(this.html);if(t){let r=n.h(this.html);e=this.renderedLiteYoutubeElement(t,r)}}if(!e&&this.providerName===`Vimeo`){let t=n.j(this.html);t&&(e=this.renderedLiteVimeoElement(t))}this.providerName===`TikTok`?e=this.renderedTikTokElement():e||(e=this.renderedEmbedHtml()),this.content=e,this.content?this.setupPlaybackObserverIfNeeded():this.markEmptyEmbedReadyForLoadObserver()}markEmptyEmbedReadyForLoadObserver(){this.setAttribute(n.S,``),queueMicrotask(()=>{this.dispatchEvent(new CustomEvent(n.k))})}markEmbedLoadDeferredBehindOverlay(){this.setAttribute(n.e,``),queueMicrotask(()=>{this.dispatchEvent(new CustomEvent(n.k))})}setupPlaybackObserverIfNeeded(){(this.providerName===`TikTok`||this.providerName===`YouTube`||this.providerName===`Vimeo`)&&this.setupPlaybackObserver()}pausePlayback(){this.providerName===`TikTok`?this.pauseTikTokPlayback():this.providerName===`YouTube`?this.pauseYouTubePlayback():this.providerName===`Vimeo`&&this.pauseVimeoPlayback()}pauseTikTokPlayback(){this.postMessageToIframe(this.iframe,{type:`pause`,"x-tiktok-player":!0})}async pauseYouTubePlayback(){let e=this.liteYoutubeElement;if(this.hasActivatedYouTubePlayer&&e?.getYTPlayer)try{let t=await e.getYTPlayer();if(t){t.pauseVideo();return}}catch{}let t=this.liteYoutubeElement?.querySelector(`iframe`)??this.iframe;this.postMessageToIframe(t,r)}pauseVimeoPlayback(){let e=this.liteVimeoElement?.shadowRoot?.querySelector(`iframe`)??this.iframe;this.postMessageToIframe(e,i)}postMessageToIframe(e,t){e?.contentWindow?.postMessage(t,this.targetOriginForIframe(e))}targetOriginForIframe(e){if(!e?.src)return`*`;try{return new URL(e.src).origin}catch{return`*`}}isEmbedBehindUnrevealedOverlay(){return this.closest(`xpromo-nsfw-blocking-container`)?!0:!!this.closest(`[${t.ti}]`)}obscuringOverlayHostsForMutationObserver(){let e=[],t=this.parentElement;for(;t;)t.hasAttribute(`embed-obscured`)&&e.push(t),t=t.parentElement;return e}teardownOverlayRevealObserver(){this.overlayRevealObserver?.disconnect(),this.overlayRevealObserver=void 0}ensureOverlayRevealObservers(){if(this.overlayRevealObserver||this.mounted)return;let e=this.obscuringOverlayHostsForMutationObserver();if(e.length>0){this.overlayRevealObserver=new MutationObserver(()=>{if(this.mounted||!this.isConnected){this.teardownOverlayRevealObserver();return}this.isEmbedBehindUnrevealedOverlay()||(this.teardownOverlayRevealObserver(),this.retryLoadAfterOverlayVisibilityChange())});for(let n of e)this.overlayRevealObserver.observe(n,{attributes:!0,attributeFilter:[t.ti]})}if(!this.isConnected||this.mounted){this.teardownOverlayRevealObserver();return}this.isEmbedBehindUnrevealedOverlay()||(this.teardownOverlayRevealObserver(),this.retryLoadAfterOverlayVisibilityChange())}retryLoadAfterOverlayVisibilityChange(){if(this.mounted)return;let e=e=>{e.length!==0&&this.loadObserverIntersectionCallback(e)},t=typeof this.loadObserver?.takeRecords==`function`?this.loadObserver.takeRecords():[];e(t),!this.mounted&&(t.length>0||(this.loadObserver&&(this.loadObserver.unobserve(this),this.loadObserver.observe(this),t=typeof this.loadObserver.takeRecords==`function`?this.loadObserver.takeRecords():[],e(t)),!(this.mounted||t.length>0)&&requestAnimationFrame(()=>{if(this.mounted||!this.isConnected)return;let t=typeof this.loadObserver?.takeRecords==`function`?this.loadObserver.takeRecords():[];e(t)})))}renderedEmbedHtml(){let e=t.ku(this.html)[0];if(e&&e instanceof HTMLElement)return e}renderedLiteYoutubeElement(n,r){return SML.di(`./DFWQlbMwqQ.js`,import.meta.url,`DFWQlbMwqQ`),e.x` <lite-youtube class="h-full max-w-none" videoid="${n}" params="${t.vf(r)}" @click="${this.handleYouTubeActivation}" js-api></lite-youtube> `}renderedLiteVimeoElement(t){return SML.di(`./CDw18M_mRF.js`,import.meta.url,`CDw18M_mRF`),e.x` <lite-vimeo class="h-full p-0" videoid="${t}"> </lite-vimeo> `}updated(e){super.updated(e),e.has(`content`)&&this.content&&this.dispatchEvent(new CustomEvent(n.k))}renderedTikTokElement(){let e=this.renderedEmbedHtml();if(e&&e instanceof HTMLElement)return e.style.border=`none`,e}};return t.Ad([t.Kd({type:String,noAccessor:!0})],o.prototype,`html`,void 0),t.Ad([t.Kd({type:String})],o.prototype,`providerName`,void 0),t.Ad([t.Gd()],o.prototype,`content`,void 0),t.Ad([t.Wd(`lite-youtube`)],o.prototype,`liteYoutubeElement`,void 0),t.Ad([t.Wd(`lite-vimeo`)],o.prototype,`liteVimeoElement`,void 0),t.Ad([t.Wd(`iframe`)],o.prototype,`iframe`,void 0),o=t.Ad([t.qd(`shreddit-embed`)],o),Object.defineProperty({get ShredditEmbed(){return o}},Symbol.toStringTag,{value:`Module`})});

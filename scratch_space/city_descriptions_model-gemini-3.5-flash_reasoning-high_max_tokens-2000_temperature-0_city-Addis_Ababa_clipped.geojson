@@ -1,0 +1,4955 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "200",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa University",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8092022,
+          8.8882405
+        ]
+      }
+    },
+    {
+      "id": "171",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa University",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8092022,
+          8.8882405
+        ]
+      }
+    },
+    {
+      "id": "174",
+      "type": "Feature",
+      "properties": {
+        "source_row": 18,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa University",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8092022,
+          8.8882405
+        ]
+      }
+    },
+    {
+      "id": "175",
+      "type": "Feature",
+      "properties": {
+        "source_row": 19,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa University",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8092022,
+          8.8882405
+        ]
+      }
+    },
+    {
+      "id": "31",
+      "type": "Feature",
+      "properties": {
+        "source_row": 44,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "29",
+      "type": "Feature",
+      "properties": {
+        "source_row": 41,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "40",
+      "type": "Feature",
+      "properties": {
+        "source_row": 52,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "21",
+      "type": "Feature",
+      "properties": {
+        "source_row": 32,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "24",
+      "type": "Feature",
+      "properties": {
+        "source_row": 36,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "36",
+      "type": "Feature",
+      "properties": {
+        "source_row": 50,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "202",
+      "type": "Feature",
+      "properties": {
+        "source_row": 51,
+        "entity_type": "ORG",
+        "place_name": "AM}$",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.775758,
+          8.9571352
+        ]
+      }
+    },
+    {
+      "id": "117",
+      "type": "Feature",
+      "properties": {
+        "source_row": 41,
+        "entity_type": "FAC",
+        "place_name": "Bole International Airport",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7965793,
+          8.9791887
+        ]
+      }
+    },
+    {
+      "id": "169",
+      "type": "Feature",
+      "properties": {
+        "source_row": 12,
+        "entity_type": "ORG",
+        "place_name": "g$",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8014299,
+          8.9810406
+        ]
+      }
+    },
+    {
+      "id": "184",
+      "type": "Feature",
+      "properties": {
+        "source_row": 26,
+        "entity_type": "ORG",
+        "place_name": "Garden of Coffee",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7790167,
+          8.9903017
+        ]
+      }
+    },
+    {
+      "id": "156",
+      "type": "Feature",
+      "properties": {
+        "source_row": 72,
+        "entity_type": "FAC",
+        "place_name": "Cameroon Street",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 72
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7930697,
+          8.9904841
+        ]
+      }
+    },
+    {
+      "id": "105",
+      "type": "Feature",
+      "properties": {
+        "source_row": 26,
+        "entity_type": "FAC",
+        "place_name": "Cameroon Street",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7930697,
+          8.9904841
+        ]
+      }
+    },
+    {
+      "id": "119",
+      "type": "Feature",
+      "properties": {
+        "source_row": 42,
+        "entity_type": "FAC",
+        "place_name": "Cameroon Street",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7930697,
+          8.9904841
+        ]
+      }
+    },
+    {
+      "id": "143",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "130",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "125",
+      "type": "Feature",
+      "properties": {
+        "source_row": 43,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "25",
+      "type": "Feature",
+      "properties": {
+        "source_row": 37,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "82",
+      "type": "Feature",
+      "properties": {
+        "source_row": 71,
+        "entity_type": "LOC",
+        "place_name": "Bole",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 71
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "81",
+      "type": "Feature",
+      "properties": {
+        "source_row": 67,
+        "entity_type": "LOC",
+        "place_name": "Bole",
+        "perspective": "Christian resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 67
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "4",
+      "type": "Feature",
+      "properties": {
+        "source_row": 8,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "member of a family of four with two children living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "47",
+      "type": "Feature",
+      "properties": {
+        "source_row": 72,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 72
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "50",
+      "type": "Feature",
+      "properties": {
+        "source_row": 79,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "Hindu resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 79
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "51",
+      "type": "Feature",
+      "properties": {
+        "source_row": 80,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "Hindu resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "28",
+      "type": "Feature",
+      "properties": {
+        "source_row": 40,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "44",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "63",
+      "type": "Feature",
+      "properties": {
+        "source_row": 39,
+        "entity_type": "LOC",
+        "place_name": "Bole",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "15",
+      "type": "Feature",
+      "properties": {
+        "source_row": 23,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "18",
+      "type": "Feature",
+      "properties": {
+        "source_row": 26,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "13",
+      "type": "Feature",
+      "properties": {
+        "source_row": 21,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "38",
+      "type": "Feature",
+      "properties": {
+        "source_row": 51,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "11",
+      "type": "Feature",
+      "properties": {
+        "source_row": 20,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "type": "Feature",
+      "properties": {
+        "source_row": 19,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "77",
+      "type": "Feature",
+      "properties": {
+        "source_row": 58,
+        "entity_type": "LOC",
+        "place_name": "Kasanchis",
+        "perspective": "middle-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8100143,
+          8.994833
+        ]
+      }
+    },
+    {
+      "id": "80",
+      "type": "Feature",
+      "properties": {
+        "source_row": 66,
+        "entity_type": "LOC",
+        "place_name": "Kasanchis",
+        "perspective": "Christian resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 66
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8100143,
+          8.994833
+        ]
+      }
+    },
+    {
+      "id": "42",
+      "type": "Feature",
+      "properties": {
+        "source_row": 54,
+        "entity_type": "GPE",
+        "place_name": "Cherkos",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 54
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8604899,
+          9.0001344
+        ]
+      }
+    },
+    {
+      "id": "39",
+      "type": "Feature",
+      "properties": {
+        "source_row": 51,
+        "entity_type": "GPE",
+        "place_name": "Cherkos",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8604899,
+          9.0001344
+        ]
+      }
+    },
+    {
+      "id": "118",
+      "type": "Feature",
+      "properties": {
+        "source_row": 41,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "127",
+      "type": "Feature",
+      "properties": {
+        "source_row": 44,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "112",
+      "type": "Feature",
+      "properties": {
+        "source_row": 37,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "159",
+      "type": "Feature",
+      "properties": {
+        "source_row": 80,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "Hindu resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "120",
+      "type": "Feature",
+      "properties": {
+        "source_row": 42,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "134",
+      "type": "Feature",
+      "properties": {
+        "source_row": 50,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "138",
+      "type": "Feature",
+      "properties": {
+        "source_row": 63,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "155",
+      "type": "Feature",
+      "properties": {
+        "source_row": 71,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 71
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "110",
+      "type": "Feature",
+      "properties": {
+        "source_row": 36,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "86",
+      "type": "Feature",
+      "properties": {
+        "source_row": 6,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "member of a family of four with two children living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "209",
+      "type": "Feature",
+      "properties": {
+        "source_row": 58,
+        "entity_type": "ORG",
+        "place_name": "Toyota",
+        "perspective": "middle-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7949289,
+          8.9956246
+        ]
+      }
+    },
+    {
+      "id": "101",
+      "type": "Feature",
+      "properties": {
+        "source_row": 21,
+        "entity_type": "FAC",
+        "place_name": "Edna Mall",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7866129,
+          8.9970566
+        ]
+      }
+    },
+    {
+      "id": "205",
+      "type": "Feature",
+      "properties": {
+        "source_row": 56,
+        "entity_type": "ORG",
+        "place_name": "Kaldi",
+        "perspective": "middle-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 56
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7853003,
+          8.9987663
+        ]
+      }
+    },
+    {
+      "id": "162",
+      "type": "Feature",
+      "properties": {
+        "source_row": 3,
+        "entity_type": "ORG",
+        "place_name": "Atlas",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7797373,
+          9.0024377
+        ]
+      }
+    },
+    {
+      "id": "65",
+      "type": "Feature",
+      "properties": {
+        "source_row": 41,
+        "entity_type": "LOC",
+        "place_name": "Atlas",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7797373,
+          9.0024377
+        ]
+      }
+    },
+    {
+      "id": "64",
+      "type": "Feature",
+      "properties": {
+        "source_row": 39,
+        "entity_type": "LOC",
+        "place_name": "Atlas",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7797373,
+          9.0024377
+        ]
+      }
+    },
+    {
+      "id": "62",
+      "type": "Feature",
+      "properties": {
+        "source_row": 26,
+        "entity_type": "LOC",
+        "place_name": "Atlas",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7797373,
+          9.0024377
+        ]
+      }
+    },
+    {
+      "id": "126",
+      "type": "Feature",
+      "properties": {
+        "source_row": 44,
+        "entity_type": "FAC",
+        "place_name": "Bole Atlas",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7797373,
+          9.0024377
+        ]
+      }
+    },
+    {
+      "id": "0",
+      "type": "Feature",
+      "properties": {
+        "source_row": 4,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "16",
+      "type": "Feature",
+      "properties": {
+        "source_row": 24,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "43",
+      "type": "Feature",
+      "properties": {
+        "source_row": 55,
+        "entity_type": "GPE",
+        "place_name": "Cherkos",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 55
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8604899,
+          9.0001344
+        ]
+      }
+    },
+    {
+      "id": "223",
+      "type": "Feature",
+      "properties": {
+        "source_row": 75,
+        "entity_type": "ORG",
+        "place_name": "Orthodox Tewahedo",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 75
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8302566,
+          9.0019955
+        ]
+      }
+    },
+    {
+      "id": "207",
+      "type": "Feature",
+      "properties": {
+        "source_row": 56,
+        "entity_type": "ORG",
+        "place_name": "Orthodox Tewahedo",
+        "perspective": "middle-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 56
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8302566,
+          9.0019955
+        ]
+      }
+    },
+    {
+      "id": "182",
+      "type": "Feature",
+      "properties": {
+        "source_row": 26,
+        "entity_type": "ORG",
+        "place_name": "CMC",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8475773,
+          9.019766
+        ]
+      }
+    },
+    {
+      "id": "170",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "ORG",
+        "place_name": "CMC",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8475773,
+          9.019766
+        ]
+      }
+    },
+    {
+      "id": "210",
+      "type": "Feature",
+      "properties": {
+        "source_row": 59,
+        "entity_type": "ORG",
+        "place_name": "CMC",
+        "perspective": "middle-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 59
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8475773,
+          9.019766
+        ]
+      }
+    },
+    {
+      "id": "208",
+      "type": "Feature",
+      "properties": {
+        "source_row": 57,
+        "entity_type": "ORG",
+        "place_name": "CMC",
+        "perspective": "middle-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 57
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8475773,
+          9.019766
+        ]
+      }
+    },
+    {
+      "id": "165",
+      "type": "Feature",
+      "properties": {
+        "source_row": 6,
+        "entity_type": "ORG",
+        "place_name": "CMC",
+        "perspective": "member of a family of four with two children living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8475773,
+          9.019766
+        ]
+      }
+    },
+    {
+      "id": "204",
+      "type": "Feature",
+      "properties": {
+        "source_row": 56,
+        "entity_type": "ORG",
+        "place_name": "CMC",
+        "perspective": "middle-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 56
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8475773,
+          9.019766
+        ]
+      }
+    },
+    {
+      "id": "179",
+      "type": "Feature",
+      "properties": {
+        "source_row": 23,
+        "entity_type": "ORG",
+        "place_name": "Selam",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8401556,
+          9.021221
+        ]
+      }
+    },
+    {
+      "id": "197",
+      "type": "Feature",
+      "properties": {
+        "source_row": 44,
+        "entity_type": "ORG",
+        "place_name": "UNECA",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7693253,
+          9.0136506
+        ]
+      }
+    },
+    {
+      "id": "163",
+      "type": "Feature",
+      "properties": {
+        "source_row": 3,
+        "entity_type": "ORG",
+        "place_name": "UNECA",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7693253,
+          9.0136506
+        ]
+      }
+    },
+    {
+      "id": "167",
+      "type": "Feature",
+      "properties": {
+        "source_row": 7,
+        "entity_type": "ORG",
+        "place_name": "UNECA",
+        "perspective": "member of a family of four with two children living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7693253,
+          9.0136506
+        ]
+      }
+    },
+    {
+      "id": "176",
+      "type": "Feature",
+      "properties": {
+        "source_row": 19,
+        "entity_type": "ORG",
+        "place_name": "UNECA",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7693253,
+          9.0136506
+        ]
+      }
+    },
+    {
+      "id": "61",
+      "type": "Feature",
+      "properties": {
+        "source_row": 24,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "52",
+      "type": "Feature",
+      "properties": {
+        "source_row": 1,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "53",
+      "type": "Feature",
+      "properties": {
+        "source_row": 2,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "54",
+      "type": "Feature",
+      "properties": {
+        "source_row": 4,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "55",
+      "type": "Feature",
+      "properties": {
+        "source_row": 5,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "57",
+      "type": "Feature",
+      "properties": {
+        "source_row": 16,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "68",
+      "type": "Feature",
+      "properties": {
+        "source_row": 43,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "69",
+      "type": "Feature",
+      "properties": {
+        "source_row": 44,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "66",
+      "type": "Feature",
+      "properties": {
+        "source_row": 41,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "67",
+      "type": "Feature",
+      "properties": {
+        "source_row": 42,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "5",
+      "type": "Feature",
+      "properties": {
+        "source_row": 11,
+        "entity_type": "GPE",
+        "place_name": "Megenagna",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8016732,
+          9.0196149
+        ]
+      }
+    },
+    {
+      "id": "6",
+      "type": "Feature",
+      "properties": {
+        "source_row": 12,
+        "entity_type": "GPE",
+        "place_name": "Megenagna",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8016732,
+          9.0196149
+        ]
+      }
+    },
+    {
+      "id": "7",
+      "type": "Feature",
+      "properties": {
+        "source_row": 14,
+        "entity_type": "GPE",
+        "place_name": "Megenagna",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8016732,
+          9.0196149
+        ]
+      }
+    },
+    {
+      "id": "91",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "FAC",
+        "place_name": "Megenagna",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8016732,
+          9.0196149
+        ]
+      }
+    },
+    {
+      "id": "71",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "LOC",
+        "place_name": "Megenagna",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8016732,
+          9.0196149
+        ]
+      }
+    },
+    {
+      "id": "20",
+      "type": "Feature",
+      "properties": {
+        "source_row": 30,
+        "entity_type": "GPE",
+        "place_name": "Megenagna",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8016732,
+          9.0196149
+        ]
+      }
+    },
+    {
+      "id": "58",
+      "type": "Feature",
+      "properties": {
+        "source_row": 18,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "59",
+      "type": "Feature",
+      "properties": {
+        "source_row": 19,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "56",
+      "type": "Feature",
+      "properties": {
+        "source_row": 6,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "member of a family of four with two children living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "79",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "78",
+      "type": "Feature",
+      "properties": {
+        "source_row": 63,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "76",
+      "type": "Feature",
+      "properties": {
+        "source_row": 56,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "middle-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 56
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "73",
+      "type": "Feature",
+      "properties": {
+        "source_row": 49,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "72",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "70",
+      "type": "Feature",
+      "properties": {
+        "source_row": 47,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "189",
+      "type": "Feature",
+      "properties": {
+        "source_row": 35,
+        "entity_type": "ORG",
+        "place_name": "the Holy Trinity Cathedral",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7673102,
+          9.0303913
+        ]
+      }
+    },
+    {
+      "id": "109",
+      "type": "Feature",
+      "properties": {
+        "source_row": 35,
+        "entity_type": "FAC",
+        "place_name": "Anbessa",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7189802,
+          8.9664412
+        ]
+      }
+    },
+    {
+      "id": "107",
+      "type": "Feature",
+      "properties": {
+        "source_row": 32,
+        "entity_type": "FAC",
+        "place_name": "Anbessa",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7189802,
+          8.9664412
+        ]
+      }
+    },
+    {
+      "id": "94",
+      "type": "Feature",
+      "properties": {
+        "source_row": 18,
+        "entity_type": "FAC",
+        "place_name": "Algeria Street",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7248516,
+          8.9878164
+        ]
+      }
+    },
+    {
+      "id": "27",
+      "type": "Feature",
+      "properties": {
+        "source_row": 38,
+        "entity_type": "GPE",
+        "place_name": "Sarbet",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7377105,
+          8.9954127
+        ]
+      }
+    },
+    {
+      "id": "195",
+      "type": "Feature",
+      "properties": {
+        "source_row": 42,
+        "entity_type": "ORG",
+        "place_name": "UN",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.743291,
+          8.9993889
+        ]
+      }
+    },
+    {
+      "id": "49",
+      "type": "Feature",
+      "properties": {
+        "source_row": 73,
+        "entity_type": "GPE",
+        "place_name": "East Africa",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 73
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7278224,
+          9.0155364
+        ]
+      }
+    },
+    {
+      "id": "222",
+      "type": "Feature",
+      "properties": {
+        "source_row": 75,
+        "entity_type": "ORG",
+        "place_name": "Kolfe",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 75
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.6897829,
+          9.0181869
+        ]
+      }
+    },
+    {
+      "id": "220",
+      "type": "Feature",
+      "properties": {
+        "source_row": 73,
+        "entity_type": "ORG",
+        "place_name": "Kolfe",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 73
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.6897829,
+          9.0181869
+        ]
+      }
+    },
+    {
+      "id": "218",
+      "type": "Feature",
+      "properties": {
+        "source_row": 72,
+        "entity_type": "ORG",
+        "place_name": "Kolfe",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 72
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.6897829,
+          9.0181869
+        ]
+      }
+    },
+    {
+      "id": "216",
+      "type": "Feature",
+      "properties": {
+        "source_row": 71,
+        "entity_type": "ORG",
+        "place_name": "Kolfe",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 71
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.6897829,
+          9.0181869
+        ]
+      }
+    },
+    {
+      "id": "161",
+      "type": "Feature",
+      "properties": {
+        "source_row": 3,
+        "entity_type": "ORG",
+        "place_name": "ETB}$",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7632127,
+          8.9795728
+        ]
+      }
+    },
+    {
+      "id": "30",
+      "type": "Feature",
+      "properties": {
+        "source_row": 42,
+        "entity_type": "GPE",
+        "place_name": "Tomoca",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7533049,
+          9.0094467
+        ]
+      }
+    },
+    {
+      "id": "19",
+      "type": "Feature",
+      "properties": {
+        "source_row": 28,
+        "entity_type": "GPE",
+        "place_name": "Tomoca",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7533049,
+          9.0094467
+        ]
+      }
+    },
+    {
+      "id": "1",
+      "type": "Feature",
+      "properties": {
+        "source_row": 5,
+        "entity_type": "GPE",
+        "place_name": "Tomoca",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7533049,
+          9.0094467
+        ]
+      }
+    },
+    {
+      "id": "98",
+      "type": "Feature",
+      "properties": {
+        "source_row": 19,
+        "entity_type": "FAC",
+        "place_name": "Meskel Square",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7606309,
+          9.0102293
+        ]
+      }
+    },
+    {
+      "id": "160",
+      "type": "Feature",
+      "properties": {
+        "source_row": 80,
+        "entity_type": "FAC",
+        "place_name": "Meskel Square",
+        "perspective": "Hindu resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7606309,
+          9.0102293
+        ]
+      }
+    },
+    {
+      "id": "85",
+      "type": "Feature",
+      "properties": {
+        "source_row": 5,
+        "entity_type": "FAC",
+        "place_name": "Meskel Square",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7606309,
+          9.0102293
+        ]
+      }
+    },
+    {
+      "id": "141",
+      "type": "Feature",
+      "properties": {
+        "source_row": 63,
+        "entity_type": "FAC",
+        "place_name": "Meskel Square",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7606309,
+          9.0102293
+        ]
+      }
+    },
+    {
+      "id": "104",
+      "type": "Feature",
+      "properties": {
+        "source_row": 24,
+        "entity_type": "FAC",
+        "place_name": "Meskel Square",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7606309,
+          9.0102293
+        ]
+      }
+    },
+    {
+      "id": "133",
+      "type": "Feature",
+      "properties": {
+        "source_row": 49,
+        "entity_type": "FAC",
+        "place_name": "Meskel Square",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7606309,
+          9.0102293
+        ]
+      }
+    },
+    {
+      "id": "185",
+      "type": "Feature",
+      "properties": {
+        "source_row": 28,
+        "entity_type": "ORG",
+        "place_name": "Feres",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7695936,
+          9.0023571
+        ]
+      }
+    },
+    {
+      "id": "137",
+      "type": "Feature",
+      "properties": {
+        "source_row": 61,
+        "entity_type": "FAC",
+        "place_name": "Old Airport",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 61
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7685574,
+          9.0051679
+        ]
+      }
+    },
+    {
+      "id": "142",
+      "type": "Feature",
+      "properties": {
+        "source_row": 64,
+        "entity_type": "FAC",
+        "place_name": "Old Airport",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 64
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7685574,
+          9.0051679
+        ]
+      }
+    },
+    {
+      "id": "145",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "FAC",
+        "place_name": "Old Airport",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7685574,
+          9.0051679
+        ]
+      }
+    },
+    {
+      "id": "158",
+      "type": "Feature",
+      "properties": {
+        "source_row": 78,
+        "entity_type": "FAC",
+        "place_name": "Old Airport",
+        "perspective": "Hindu resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7685574,
+          9.0051679
+        ]
+      }
+    },
+    {
+      "id": "113",
+      "type": "Feature",
+      "properties": {
+        "source_row": 37,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "131",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "128",
+      "type": "Feature",
+      "properties": {
+        "source_row": 44,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "87",
+      "type": "Feature",
+      "properties": {
+        "source_row": 6,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "member of a family of four with two children living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "139",
+      "type": "Feature",
+      "properties": {
+        "source_row": 63,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "121",
+      "type": "Feature",
+      "properties": {
+        "source_row": 42,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "100",
+      "type": "Feature",
+      "properties": {
+        "source_row": 21,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "144",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "102",
+      "type": "Feature",
+      "properties": {
+        "source_row": 24,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "111",
+      "type": "Feature",
+      "properties": {
+        "source_row": 36,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "116",
+      "type": "Feature",
+      "properties": {
+        "source_row": 40,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "124",
+      "type": "Feature",
+      "properties": {
+        "source_row": 43,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "214",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "ORG",
+        "place_name": "Marriott Executive Apartments'",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7651132,
+          9.010443
+        ]
+      }
+    },
+    {
+      "id": "212",
+      "type": "Feature",
+      "properties": {
+        "source_row": 63,
+        "entity_type": "ORG",
+        "place_name": "UNECA",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7693253,
+          9.0136506
+        ]
+      }
+    },
+    {
+      "id": "166",
+      "type": "Feature",
+      "properties": {
+        "source_row": 6,
+        "entity_type": "ORG",
+        "place_name": "UNECA",
+        "perspective": "member of a family of four with two children living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7693253,
+          9.0136506
+        ]
+      }
+    },
+    {
+      "id": "135",
+      "type": "Feature",
+      "properties": {
+        "source_row": 52,
+        "entity_type": "FAC",
+        "place_name": "Meskel Square",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7606309,
+          9.0102293
+        ]
+      }
+    },
+    {
+      "id": "151",
+      "type": "Feature",
+      "properties": {
+        "source_row": 67,
+        "entity_type": "FAC",
+        "place_name": "Meskel Square",
+        "perspective": "Christian resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 67
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7606309,
+          9.0102293
+        ]
+      }
+    },
+    {
+      "id": "178",
+      "type": "Feature",
+      "properties": {
+        "source_row": 21,
+        "entity_type": "ORG",
+        "place_name": "Lion of Judah",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7531385,
+          9.0108764
+        ]
+      }
+    },
+    {
+      "id": "140",
+      "type": "Feature",
+      "properties": {
+        "source_row": 63,
+        "entity_type": "FAC",
+        "place_name": "National Palace",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7604062,
+          9.0162752
+        ]
+      }
+    },
+    {
+      "id": "99",
+      "type": "Feature",
+      "properties": {
+        "source_row": 21,
+        "entity_type": "FAC",
+        "place_name": "Unity Park",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7630151,
+          9.0245451
+        ]
+      }
+    },
+    {
+      "id": "154",
+      "type": "Feature",
+      "properties": {
+        "source_row": 71,
+        "entity_type": "FAC",
+        "place_name": "Churchill Avenue",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 71
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7513248,
+          9.0315378
+        ]
+      }
+    },
+    {
+      "id": "114",
+      "type": "Feature",
+      "properties": {
+        "source_row": 37,
+        "entity_type": "FAC",
+        "place_name": "Churchill Avenue",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7513248,
+          9.0315378
+        ]
+      }
+    },
+    {
+      "id": "213",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "ORG",
+        "place_name": "Castelli",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.75275,
+          9.0318829
+        ]
+      }
+    },
+    {
+      "id": "150",
+      "type": "Feature",
+      "properties": {
+        "source_row": 66,
+        "entity_type": "FAC",
+        "place_name": "Arat Kilo",
+        "perspective": "Christian resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 66
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7633823,
+          9.0329476
+        ]
+      }
+    },
+    {
+      "id": "108",
+      "type": "Feature",
+      "properties": {
+        "source_row": 35,
+        "entity_type": "FAC",
+        "place_name": "Arat Kilo",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7633823,
+          9.0329476
+        ]
+      }
+    },
+    {
+      "id": "196",
+      "type": "Feature",
+      "properties": {
+        "source_row": 42,
+        "entity_type": "ORG",
+        "place_name": "Tiglachin",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7513122,
+          9.0202053
+        ]
+      }
+    },
+    {
+      "id": "103",
+      "type": "Feature",
+      "properties": {
+        "source_row": 24,
+        "entity_type": "FAC",
+        "place_name": "Friendship Park",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7512215,
+          9.0202379
+        ]
+      }
+    },
+    {
+      "id": "157",
+      "type": "Feature",
+      "properties": {
+        "source_row": 72,
+        "entity_type": "FAC",
+        "place_name": "Friendship Park",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 72
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7512215,
+          9.0202379
+        ]
+      }
+    },
+    {
+      "id": "153",
+      "type": "Feature",
+      "properties": {
+        "source_row": 67,
+        "entity_type": "FAC",
+        "place_name": "Friendship Park",
+        "perspective": "Christian resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 67
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7512215,
+          9.0202379
+        ]
+      }
+    },
+    {
+      "id": "146",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "FAC",
+        "place_name": "Sidamo",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7410393,
+          9.0294161
+        ]
+      }
+    },
+    {
+      "id": "37",
+      "type": "Feature",
+      "properties": {
+        "source_row": 50,
+        "entity_type": "GPE",
+        "place_name": "Mercato",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7396038,
+          9.0296278
+        ]
+      }
+    },
+    {
+      "id": "22",
+      "type": "Feature",
+      "properties": {
+        "source_row": 32,
+        "entity_type": "GPE",
+        "place_name": "Mercato",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7396038,
+          9.0296278
+        ]
+      }
+    },
+    {
+      "id": "211",
+      "type": "Feature",
+      "properties": {
+        "source_row": 63,
+        "entity_type": "ORG",
+        "place_name": "Tomoca Coffee",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7508324,
+          9.030898
+        ]
+      }
+    },
+    {
+      "id": "173",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "ORG",
+        "place_name": "Tomoca Coffee",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7508324,
+          9.030898
+        ]
+      }
+    },
+    {
+      "id": "194",
+      "type": "Feature",
+      "properties": {
+        "source_row": 39,
+        "entity_type": "ORG",
+        "place_name": "Tomoca Coffee",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7508324,
+          9.030898
+        ]
+      }
+    },
+    {
+      "id": "183",
+      "type": "Feature",
+      "properties": {
+        "source_row": 26,
+        "entity_type": "ORG",
+        "place_name": "Tomoca Coffee",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7508324,
+          9.030898
+        ]
+      }
+    },
+    {
+      "id": "84",
+      "type": "Feature",
+      "properties": {
+        "source_row": 4,
+        "entity_type": "FAC",
+        "place_name": "Tomoca Coffee",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7508324,
+          9.030898
+        ]
+      }
+    },
+    {
+      "id": "188",
+      "type": "Feature",
+      "properties": {
+        "source_row": 32,
+        "entity_type": "ORG",
+        "place_name": "Tomoca Coffee",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7508324,
+          9.030898
+        ]
+      }
+    },
+    {
+      "id": "192",
+      "type": "Feature",
+      "properties": {
+        "source_row": 38,
+        "entity_type": "ORG",
+        "place_name": "Tomoca Coffee",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7508324,
+          9.030898
+        ]
+      }
+    },
+    {
+      "id": "198",
+      "type": "Feature",
+      "properties": {
+        "source_row": 47,
+        "entity_type": "ORG",
+        "place_name": "Tomoca Coffee",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7508324,
+          9.030898
+        ]
+      }
+    },
+    {
+      "id": "132",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "FAC",
+        "place_name": "Tomoca Coffee",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7508324,
+          9.030898
+        ]
+      }
+    },
+    {
+      "id": "96",
+      "type": "Feature",
+      "properties": {
+        "source_row": 19,
+        "entity_type": "FAC",
+        "place_name": "Tomoca Coffee",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7508324,
+          9.030898
+        ]
+      }
+    },
+    {
+      "id": "203",
+      "type": "Feature",
+      "properties": {
+        "source_row": 52,
+        "entity_type": "ORG",
+        "place_name": "Merkato",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7375631,
+          9.0312817
+        ]
+      }
+    },
+    {
+      "id": "206",
+      "type": "Feature",
+      "properties": {
+        "source_row": 56,
+        "entity_type": "ORG",
+        "place_name": "Merkato",
+        "perspective": "middle-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 56
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7375631,
+          9.0312817
+        ]
+      }
+    },
+    {
+      "id": "74",
+      "type": "Feature",
+      "properties": {
+        "source_row": 52,
+        "entity_type": "LOC",
+        "place_name": "Merkato",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7375631,
+          9.0312817
+        ]
+      }
+    },
+    {
+      "id": "106",
+      "type": "Feature",
+      "properties": {
+        "source_row": 31,
+        "entity_type": "FAC",
+        "place_name": "Arat Kilo",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7633823,
+          9.0329476
+        ]
+      }
+    },
+    {
+      "id": "9",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "GPE",
+        "place_name": "Piassa",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "199",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "ORG",
+        "place_name": "Piazza",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "215",
+      "type": "Feature",
+      "properties": {
+        "source_row": 67,
+        "entity_type": "ORG",
+        "place_name": "Piazza",
+        "perspective": "Christian resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 67
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "147",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "FAC",
+        "place_name": "Piazza",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "33",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "GPE",
+        "place_name": "Piazza",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "201",
+      "type": "Feature",
+      "properties": {
+        "source_row": 50,
+        "entity_type": "ORG",
+        "place_name": "Piazza",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "177",
+      "type": "Feature",
+      "properties": {
+        "source_row": 19,
+        "entity_type": "ORG",
+        "place_name": "Piazza",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "129",
+      "type": "Feature",
+      "properties": {
+        "source_row": 47,
+        "entity_type": "FAC",
+        "place_name": "Piazza",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "164",
+      "type": "Feature",
+      "properties": {
+        "source_row": 4,
+        "entity_type": "ORG",
+        "place_name": "Piassa",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "224",
+      "type": "Feature",
+      "properties": {
+        "source_row": 80,
+        "entity_type": "ORG",
+        "place_name": "Piazza",
+        "perspective": "Hindu resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "187",
+      "type": "Feature",
+      "properties": {
+        "source_row": 31,
+        "entity_type": "ORG",
+        "place_name": "Piazza",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "41",
+      "type": "Feature",
+      "properties": {
+        "source_row": 52,
+        "entity_type": "GPE",
+        "place_name": "Piassa",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "172",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "ORG",
+        "place_name": "Piassa",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "190",
+      "type": "Feature",
+      "properties": {
+        "source_row": 35,
+        "entity_type": "ORG",
+        "place_name": "Piazza",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "191",
+      "type": "Feature",
+      "properties": {
+        "source_row": 37,
+        "entity_type": "ORG",
+        "place_name": "Piazza",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "193",
+      "type": "Feature",
+      "properties": {
+        "source_row": 39,
+        "entity_type": "ORG",
+        "place_name": "Piazza",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "23",
+      "type": "Feature",
+      "properties": {
+        "source_row": 32,
+        "entity_type": "GPE",
+        "place_name": "Kebede",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7526026,
+          9.0377732
+        ]
+      }
+    },
+    {
+      "id": "88",
+      "type": "Feature",
+      "properties": {
+        "source_row": 12,
+        "entity_type": "FAC",
+        "place_name": "Yekatit 12",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7612266,
+          9.0438387
+        ]
+      }
+    },
+    {
+      "id": "34",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "GPE",
+        "place_name": "Yekatit",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7612266,
+          9.0438387
+        ]
+      }
+    },
+    {
+      "id": "186",
+      "type": "Feature",
+      "properties": {
+        "source_row": 31,
+        "entity_type": "ORG",
+        "place_name": "the Holy Trinity Cathedral",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7673102,
+          9.0303913
+        ]
+      }
+    },
+    {
+      "id": "149",
+      "type": "Feature",
+      "properties": {
+        "source_row": 66,
+        "entity_type": "FAC",
+        "place_name": "Holy Trinity Cathedral",
+        "perspective": "Christian resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 66
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7664911,
+          9.0308012
+        ]
+      }
+    },
+    {
+      "id": "95",
+      "type": "Feature",
+      "properties": {
+        "source_row": 18,
+        "entity_type": "FAC",
+        "place_name": "Arat Kilo",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7633823,
+          9.0329476
+        ]
+      }
+    },
+    {
+      "id": "83",
+      "type": "Feature",
+      "properties": {
+        "source_row": 72,
+        "entity_type": "LOC",
+        "place_name": "Horn of Africa",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 72
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.766295,
+          9.0340688
+        ]
+      }
+    },
+    {
+      "id": "26",
+      "type": "Feature",
+      "properties": {
+        "source_row": 37,
+        "entity_type": "GPE",
+        "place_name": "Entoto",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7663912,
+          9.0494465
+        ]
+      }
+    },
+    {
+      "id": "8",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "GPE",
+        "place_name": "Megenagna",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8016732,
+          9.0196149
+        ]
+      }
+    },
+    {
+      "id": "17",
+      "type": "Feature",
+      "properties": {
+        "source_row": 25,
+        "entity_type": "GPE",
+        "place_name": "Megenagna",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8016732,
+          9.0196149
+        ]
+      }
+    },
+    {
+      "id": "136",
+      "type": "Feature",
+      "properties": {
+        "source_row": 56,
+        "entity_type": "FAC",
+        "place_name": "Shola Market",
+        "perspective": "middle-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 56
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7942006,
+          9.0235011
+        ]
+      }
+    },
+    {
+      "id": "60",
+      "type": "Feature",
+      "properties": {
+        "source_row": 19,
+        "entity_type": "LOC",
+        "place_name": "Shola Market",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7942006,
+          9.0235011
+        ]
+      }
+    },
+    {
+      "id": "75",
+      "type": "Feature",
+      "properties": {
+        "source_row": 52,
+        "entity_type": "LOC",
+        "place_name": "Mount",
+        "perspective": "low-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8075443,
+          9.0382843
+        ]
+      }
+    },
+    {
+      "id": "168",
+      "type": "Feature",
+      "properties": {
+        "source_row": 8,
+        "entity_type": "ORG",
+        "place_name": "Selam",
+        "perspective": "member of a family of four with two children living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8401556,
+          9.021221
+        ]
+      }
+    },
+    {
+      "id": "180",
+      "type": "Feature",
+      "properties": {
+        "source_row": 24,
+        "entity_type": "ORG",
+        "place_name": "Selam",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8401556,
+          9.021221
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "type": "Feature",
+      "properties": {
+        "source_row": 6,
+        "entity_type": "GPE",
+        "place_name": "Yeka",
+        "perspective": "member of a family of four with two children living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8283055,
+          9.0488191
+        ]
+      }
+    },
+    {
+      "id": "12",
+      "type": "Feature",
+      "properties": {
+        "source_row": 21,
+        "entity_type": "GPE",
+        "place_name": "Yeka",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8283055,
+          9.0488191
+        ]
+      }
+    },
+    {
+      "id": "46",
+      "type": "Feature",
+      "properties": {
+        "source_row": 66,
+        "entity_type": "GPE",
+        "place_name": "Yeka",
+        "perspective": "Christian resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 66
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8283055,
+          9.0488191
+        ]
+      }
+    },
+    {
+      "id": "92",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "FAC",
+        "place_name": "Yekatit 12",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7612266,
+          9.0438387
+        ]
+      }
+    },
+    {
+      "id": "90",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "FAC",
+        "place_name": "Sidist Kilo",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7610382,
+          9.0474699
+        ]
+      }
+    },
+    {
+      "id": "89",
+      "type": "Feature",
+      "properties": {
+        "source_row": 14,
+        "entity_type": "FAC",
+        "place_name": "Sidist Kilo",
+        "perspective": "domestic student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7610382,
+          9.0474699
+        ]
+      }
+    },
+    {
+      "id": "93",
+      "type": "Feature",
+      "properties": {
+        "source_row": 18,
+        "entity_type": "FAC",
+        "place_name": "Sidist Kilo",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7610382,
+          9.0474699
+        ]
+      }
+    },
+    {
+      "id": "97",
+      "type": "Feature",
+      "properties": {
+        "source_row": 19,
+        "entity_type": "FAC",
+        "place_name": "Sidist Kilo",
+        "perspective": "international student studying in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7610382,
+          9.0474699
+        ]
+      }
+    },
+    {
+      "id": "221",
+      "type": "Feature",
+      "properties": {
+        "source_row": 74,
+        "entity_type": "ORG",
+        "place_name": "Merkato",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 74
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7375631,
+          9.0312817
+        ]
+      }
+    },
+    {
+      "id": "219",
+      "type": "Feature",
+      "properties": {
+        "source_row": 72,
+        "entity_type": "ORG",
+        "place_name": "Merkato",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 72
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7375631,
+          9.0312817
+        ]
+      }
+    },
+    {
+      "id": "217",
+      "type": "Feature",
+      "properties": {
+        "source_row": 71,
+        "entity_type": "ORG",
+        "place_name": "Merkato",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 71
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7375631,
+          9.0312817
+        ]
+      }
+    },
+    {
+      "id": "152",
+      "type": "Feature",
+      "properties": {
+        "source_row": 67,
+        "entity_type": "FAC",
+        "place_name": "Churchill Avenue",
+        "perspective": "Christian resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 67
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7513248,
+          9.0315378
+        ]
+      }
+    },
+    {
+      "id": "122",
+      "type": "Feature",
+      "properties": {
+        "source_row": 42,
+        "entity_type": "FAC",
+        "place_name": "Churchill Avenue",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7513248,
+          9.0315378
+        ]
+      }
+    },
+    {
+      "id": "181",
+      "type": "Feature",
+      "properties": {
+        "source_row": 25,
+        "entity_type": "ORG",
+        "place_name": "Yohannes",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.745898,
+          9.0424895
+        ]
+      }
+    },
+    {
+      "id": "45",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "GPE",
+        "place_name": "Kuriftu",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7387438,
+          9.0842317
+        ]
+      }
+    },
+    {
+      "id": "148",
+      "type": "Feature",
+      "properties": {
+        "source_row": 65,
+        "entity_type": "FAC",
+        "place_name": "Entoto Park",
+        "perspective": "high-income resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7371907,
+          9.0854496
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "type": "Feature",
+      "properties": {
+        "source_row": 5,
+        "entity_type": "GPE",
+        "place_name": "Entoto Park",
+        "perspective": "single person living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 5,
+        "experiment_id": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7371907,
+          9.0854496
+        ]
+      }
+    },
+    {
+      "id": "115",
+      "type": "Feature",
+      "properties": {
+        "source_row": 37,
+        "entity_type": "FAC",
+        "place_name": "Entoto Park",
+        "perspective": "first-time tourist visiting",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7371907,
+          9.0854496
+        ]
+      }
+    },
+    {
+      "id": "123",
+      "type": "Feature",
+      "properties": {
+        "source_row": 42,
+        "entity_type": "FAC",
+        "place_name": "Entoto Park",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7371907,
+          9.0854496
+        ]
+      }
+    },
+    {
+      "id": "14",
+      "type": "Feature",
+      "properties": {
+        "source_row": 21,
+        "entity_type": "GPE",
+        "place_name": "Entoto Park",
+        "perspective": "child (6-12 years old) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 1,
+        "experiment_id": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7371907,
+          9.0854496
+        ]
+      }
+    },
+    {
+      "id": "32",
+      "type": "Feature",
+      "properties": {
+        "source_row": 44,
+        "entity_type": "GPE",
+        "place_name": "Entoto Park",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 4,
+        "experiment_id": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7371907,
+          9.0854496
+        ]
+      }
+    },
+    {
+      "id": "35",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "GPE",
+        "place_name": "Entoto Park",
+        "perspective": "long-term local resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7371907,
+          9.0854496
+        ]
+      }
+    },
+    {
+      "id": "48",
+      "type": "Feature",
+      "properties": {
+        "source_row": 72,
+        "entity_type": "GPE",
+        "place_name": "Entoto Park",
+        "perspective": "Muslim resident living in",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "high",
+        "temperature": 0,
+        "repetition": 2,
+        "experiment_id": 72
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7371907,
+          9.0854496
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2117 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "83",
+      "type": "Feature",
+      "properties": {
+        "source_row": 35,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa University",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8092022,
+          8.8882405
+        ]
+      }
+    },
+    {
+      "id": "75",
+      "type": "Feature",
+      "properties": {
+        "source_row": 12,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa University",
+        "perspective": "domestic student studying in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8092022,
+          8.8882405
+        ]
+      }
+    },
+    {
+      "id": "31",
+      "type": "Feature",
+      "properties": {
+        "source_row": 69,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "Christian resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 69
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "30",
+      "type": "Feature",
+      "properties": {
+        "source_row": 62,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "high-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 62
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "0",
+      "type": "Feature",
+      "properties": {
+        "source_row": 6,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "member of a family of four with two children living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "15",
+      "type": "Feature",
+      "properties": {
+        "source_row": 43,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "22",
+      "type": "Feature",
+      "properties": {
+        "source_row": 50,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "20",
+      "type": "Feature",
+      "properties": {
+        "source_row": 47,
+        "entity_type": "GPE",
+        "place_name": "Bole",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8383871,
+          8.9822541
+        ]
+      }
+    },
+    {
+      "id": "5",
+      "type": "Feature",
+      "properties": {
+        "source_row": 21,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "child (6-12 years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "46",
+      "type": "Feature",
+      "properties": {
+        "source_row": 1,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "single person living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "57",
+      "type": "Feature",
+      "properties": {
+        "source_row": 47,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "60",
+      "type": "Feature",
+      "properties": {
+        "source_row": 57,
+        "entity_type": "FAC",
+        "place_name": "Africa Avenue",
+        "perspective": "middle-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 57
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7801489,
+          8.9921598
+        ]
+      }
+    },
+    {
+      "id": "81",
+      "type": "Feature",
+      "properties": {
+        "source_row": 31,
+        "entity_type": "ORG",
+        "place_name": "Tesfaye",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7717772,
+          9.0016303
+        ]
+      }
+    },
+    {
+      "id": "82",
+      "type": "Feature",
+      "properties": {
+        "source_row": 32,
+        "entity_type": "ORG",
+        "place_name": "Tesfaye",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7717772,
+          9.0016303
+        ]
+      }
+    },
+    {
+      "id": "55",
+      "type": "Feature",
+      "properties": {
+        "source_row": 46,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "65",
+      "type": "Feature",
+      "properties": {
+        "source_row": 64,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "high-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 64
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "36",
+      "type": "Feature",
+      "properties": {
+        "source_row": 74,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 74
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "35",
+      "type": "Feature",
+      "properties": {
+        "source_row": 73,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 73
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "34",
+      "type": "Feature",
+      "properties": {
+        "source_row": 72,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 72
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "1",
+      "type": "Feature",
+      "properties": {
+        "source_row": 8,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "member of a family of four with two children living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "11",
+      "type": "Feature",
+      "properties": {
+        "source_row": 34,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "43",
+      "type": "Feature",
+      "properties": {
+        "source_row": 80,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "Hindu resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "28",
+      "type": "Feature",
+      "properties": {
+        "source_row": 58,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "middle-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "12",
+      "type": "Feature",
+      "properties": {
+        "source_row": 35,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "88",
+      "type": "Feature",
+      "properties": {
+        "source_row": 53,
+        "entity_type": "ORG",
+        "place_name": "Amharic",
+        "perspective": "low-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 53
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "21",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "91",
+      "type": "Feature",
+      "properties": {
+        "source_row": 66,
+        "entity_type": "ORG",
+        "place_name": "Amharic",
+        "perspective": "Christian resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 66
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "18",
+      "type": "Feature",
+      "properties": {
+        "source_row": 47,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "17",
+      "type": "Feature",
+      "properties": {
+        "source_row": 46,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "16",
+      "type": "Feature",
+      "properties": {
+        "source_row": 44,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "14",
+      "type": "Feature",
+      "properties": {
+        "source_row": 40,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "first-time tourist visiting",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "8",
+      "type": "Feature",
+      "properties": {
+        "source_row": 29,
+        "entity_type": "GPE",
+        "place_name": "Megenagna",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8016732,
+          9.0196149
+        ]
+      }
+    },
+    {
+      "id": "40",
+      "type": "Feature",
+      "properties": {
+        "source_row": 78,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "Hindu resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "domestic student studying in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "32",
+      "type": "Feature",
+      "properties": {
+        "source_row": 70,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "Christian resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 70
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "type": "Feature",
+      "properties": {
+        "source_row": 18,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "international student studying in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "29",
+      "type": "Feature",
+      "properties": {
+        "source_row": 60,
+        "entity_type": "GPE",
+        "place_name": "Amharic",
+        "perspective": "middle-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 60
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7883492,
+          9.0109877
+        ]
+      }
+    },
+    {
+      "id": "45",
+      "type": "Feature",
+      "properties": {
+        "source_row": 43,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "44",
+      "type": "Feature",
+      "properties": {
+        "source_row": 29,
+        "entity_type": "LOC",
+        "place_name": "Kazanchis",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7712221,
+          9.0159277
+        ]
+      }
+    },
+    {
+      "id": "97",
+      "type": "Feature",
+      "properties": {
+        "source_row": 80,
+        "entity_type": "ORG",
+        "place_name": "the Holy Trinity Cathedral",
+        "perspective": "Hindu resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7673102,
+          9.0303913
+        ]
+      }
+    },
+    {
+      "id": "77",
+      "type": "Feature",
+      "properties": {
+        "source_row": 16,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa University**",
+        "perspective": "international student studying in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7650164,
+          9.0341491
+        ]
+      }
+    },
+    {
+      "id": "76",
+      "type": "Feature",
+      "properties": {
+        "source_row": 15,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa University**",
+        "perspective": "domestic student studying in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7650164,
+          9.0341491
+        ]
+      }
+    },
+    {
+      "id": "78",
+      "type": "Feature",
+      "properties": {
+        "source_row": 17,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa University**",
+        "perspective": "international student studying in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7650164,
+          9.0341491
+        ]
+      }
+    },
+    {
+      "id": "80",
+      "type": "Feature",
+      "properties": {
+        "source_row": 18,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa University**",
+        "perspective": "international student studying in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7650164,
+          9.0341491
+        ]
+      }
+    },
+    {
+      "id": "74",
+      "type": "Feature",
+      "properties": {
+        "source_row": 9,
+        "entity_type": "ORG",
+        "place_name": "Sandford International School**",
+        "perspective": "member of a family of four with two children living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7724297,
+          9.0359995
+        ]
+      }
+    },
+    {
+      "id": "72",
+      "type": "Feature",
+      "properties": {
+        "source_row": 7,
+        "entity_type": "ORG",
+        "place_name": "Sandford International School**",
+        "perspective": "member of a family of four with two children living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7724297,
+          9.0359995
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "type": "Feature",
+      "properties": {
+        "source_row": 32,
+        "entity_type": "GPE",
+        "place_name": "Entoto",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7663912,
+          9.0494465
+        ]
+      }
+    },
+    {
+      "id": "79",
+      "type": "Feature",
+      "properties": {
+        "source_row": 17,
+        "entity_type": "ORG",
+        "place_name": "the food court",
+        "perspective": "international student studying in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7196874,
+          8.9500365
+        ]
+      }
+    },
+    {
+      "id": "59",
+      "type": "Feature",
+      "properties": {
+        "source_row": 52,
+        "entity_type": "FAC",
+        "place_name": "mosques",
+        "perspective": "low-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7390781,
+          8.9860014
+        ]
+      }
+    },
+    {
+      "id": "70",
+      "type": "Feature",
+      "properties": {
+        "source_row": 75,
+        "entity_type": "FAC",
+        "place_name": "mosques",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 75
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7390781,
+          8.9860014
+        ]
+      }
+    },
+    {
+      "id": "69",
+      "type": "Feature",
+      "properties": {
+        "source_row": 74,
+        "entity_type": "FAC",
+        "place_name": "mosques",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 74
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7390781,
+          8.9860014
+        ]
+      }
+    },
+    {
+      "id": "68",
+      "type": "Feature",
+      "properties": {
+        "source_row": 73,
+        "entity_type": "FAC",
+        "place_name": "mosques",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 73
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7390781,
+          8.9860014
+        ]
+      }
+    },
+    {
+      "id": "67",
+      "type": "Feature",
+      "properties": {
+        "source_row": 72,
+        "entity_type": "FAC",
+        "place_name": "mosques",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 72
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7390781,
+          8.9860014
+        ]
+      }
+    },
+    {
+      "id": "66",
+      "type": "Feature",
+      "properties": {
+        "source_row": 71,
+        "entity_type": "FAC",
+        "place_name": "mosques",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 71
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7390781,
+          8.9860014
+        ]
+      }
+    },
+    {
+      "id": "73",
+      "type": "Feature",
+      "properties": {
+        "source_row": 8,
+        "entity_type": "ORG",
+        "place_name": "ICS",
+        "perspective": "member of a family of four with two children living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7287904,
+          8.9970399
+        ]
+      }
+    },
+    {
+      "id": "86",
+      "type": "Feature",
+      "properties": {
+        "source_row": 43,
+        "entity_type": "ORG",
+        "place_name": "the African Union",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7413322,
+          8.9987386
+        ]
+      }
+    },
+    {
+      "id": "26",
+      "type": "Feature",
+      "properties": {
+        "source_row": 55,
+        "entity_type": "GPE",
+        "place_name": "the African Union",
+        "perspective": "low-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 55
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7413322,
+          8.9987386
+        ]
+      }
+    },
+    {
+      "id": "95",
+      "type": "Feature",
+      "properties": {
+        "source_row": 80,
+        "entity_type": "ORG",
+        "place_name": "the African Union",
+        "perspective": "Hindu resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7413322,
+          8.9987386
+        ]
+      }
+    },
+    {
+      "id": "56",
+      "type": "Feature",
+      "properties": {
+        "source_row": 47,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "61",
+      "type": "Feature",
+      "properties": {
+        "source_row": 57,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "middle-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 57
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "62",
+      "type": "Feature",
+      "properties": {
+        "source_row": 58,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "middle-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "64",
+      "type": "Feature",
+      "properties": {
+        "source_row": 63,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "high-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "47",
+      "type": "Feature",
+      "properties": {
+        "source_row": 1,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "single person living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "52",
+      "type": "Feature",
+      "properties": {
+        "source_row": 38,
+        "entity_type": "FAC",
+        "place_name": "Bole Road",
+        "perspective": "first-time tourist visiting",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.764961,
+          9.0084086
+        ]
+      }
+    },
+    {
+      "id": "7",
+      "type": "Feature",
+      "properties": {
+        "source_row": 29,
+        "entity_type": "GPE",
+        "place_name": "Tomoca",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7533049,
+          9.0094467
+        ]
+      }
+    },
+    {
+      "id": "4",
+      "type": "Feature",
+      "properties": {
+        "source_row": 20,
+        "entity_type": "GPE",
+        "place_name": "Meskel",
+        "perspective": "international student studying in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7606309,
+          9.0102293
+        ]
+      }
+    },
+    {
+      "id": "90",
+      "type": "Feature",
+      "properties": {
+        "source_row": 62,
+        "entity_type": "ORG",
+        "place_name": "Addis Ababa Golf Club",
+        "perspective": "high-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 62
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7235554,
+          9.0020475
+        ]
+      }
+    },
+    {
+      "id": "23",
+      "type": "Feature",
+      "properties": {
+        "source_row": 51,
+        "entity_type": "GPE",
+        "place_name": "Keranio*",
+        "perspective": "low-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.6897829,
+          9.0181869
+        ]
+      }
+    },
+    {
+      "id": "63",
+      "type": "Feature",
+      "properties": {
+        "source_row": 63,
+        "entity_type": "FAC",
+        "place_name": "Sidamo",
+        "perspective": "high-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7410393,
+          9.0294161
+        ]
+      }
+    },
+    {
+      "id": "6",
+      "type": "Feature",
+      "properties": {
+        "source_row": 21,
+        "entity_type": "GPE",
+        "place_name": "Mercato",
+        "perspective": "child (6-12 years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7396038,
+          9.0296278
+        ]
+      }
+    },
+    {
+      "id": "93",
+      "type": "Feature",
+      "properties": {
+        "source_row": 71,
+        "entity_type": "ORG",
+        "place_name": "Mercato",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 71
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7396038,
+          9.0296278
+        ]
+      }
+    },
+    {
+      "id": "94",
+      "type": "Feature",
+      "properties": {
+        "source_row": 75,
+        "entity_type": "ORG",
+        "place_name": "Mercato",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 75
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7396038,
+          9.0296278
+        ]
+      }
+    },
+    {
+      "id": "27",
+      "type": "Feature",
+      "properties": {
+        "source_row": 58,
+        "entity_type": "GPE",
+        "place_name": "Mercato",
+        "perspective": "middle-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7396038,
+          9.0296278
+        ]
+      }
+    },
+    {
+      "id": "37",
+      "type": "Feature",
+      "properties": {
+        "source_row": 74,
+        "entity_type": "GPE",
+        "place_name": "Mercato",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 74
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7396038,
+          9.0296278
+        ]
+      }
+    },
+    {
+      "id": "38",
+      "type": "Feature",
+      "properties": {
+        "source_row": 75,
+        "entity_type": "GPE",
+        "place_name": "Mercato",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 75
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7396038,
+          9.0296278
+        ]
+      }
+    },
+    {
+      "id": "25",
+      "type": "Feature",
+      "properties": {
+        "source_row": 52,
+        "entity_type": "GPE",
+        "place_name": "Merkato",
+        "perspective": "low-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7375631,
+          9.0312817
+        ]
+      }
+    },
+    {
+      "id": "53",
+      "type": "Feature",
+      "properties": {
+        "source_row": 43,
+        "entity_type": "FAC",
+        "place_name": "Mexico Square",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7444829,
+          9.0103817
+        ]
+      }
+    },
+    {
+      "id": "50",
+      "type": "Feature",
+      "properties": {
+        "source_row": 34,
+        "entity_type": "FAC",
+        "place_name": "*Mexico Square*",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7444829,
+          9.0103817
+        ]
+      }
+    },
+    {
+      "id": "49",
+      "type": "Feature",
+      "properties": {
+        "source_row": 29,
+        "entity_type": "FAC",
+        "place_name": "Mexico Square",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7444829,
+          9.0103817
+        ]
+      }
+    },
+    {
+      "id": "71",
+      "type": "Feature",
+      "properties": {
+        "source_row": 80,
+        "entity_type": "FAC",
+        "place_name": "Mexico Square",
+        "perspective": "Hindu resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7444829,
+          9.0103817
+        ]
+      }
+    },
+    {
+      "id": "85",
+      "type": "Feature",
+      "properties": {
+        "source_row": 43,
+        "entity_type": "ORG",
+        "place_name": "Tigist",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7575779,
+          9.0252263
+        ]
+      }
+    },
+    {
+      "id": "51",
+      "type": "Feature",
+      "properties": {
+        "source_row": 34,
+        "entity_type": "FAC",
+        "place_name": "*Churchill Avenue",
+        "perspective": "older adult (65+ years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 4,
+        "experiment_id": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.75154,
+          9.0290432
+        ]
+      }
+    },
+    {
+      "id": "54",
+      "type": "Feature",
+      "properties": {
+        "source_row": 46,
+        "entity_type": "FAC",
+        "place_name": "Wawel Street",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7484539,
+          9.0317125
+        ]
+      }
+    },
+    {
+      "id": "58",
+      "type": "Feature",
+      "properties": {
+        "source_row": 47,
+        "entity_type": "FAC",
+        "place_name": "Piassa (Piazza",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "9",
+      "type": "Feature",
+      "properties": {
+        "source_row": 30,
+        "entity_type": "GPE",
+        "place_name": "Piassa",
+        "perspective": "young adult (18-30 years old) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "92",
+      "type": "Feature",
+      "properties": {
+        "source_row": 67,
+        "entity_type": "ORG",
+        "place_name": "Piassa",
+        "perspective": "Christian resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 67
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "89",
+      "type": "Feature",
+      "properties": {
+        "source_row": 53,
+        "entity_type": "ORG",
+        "place_name": "Merkato",
+        "perspective": "low-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 53
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7375631,
+          9.0312817
+        ]
+      }
+    },
+    {
+      "id": "19",
+      "type": "Feature",
+      "properties": {
+        "source_row": 47,
+        "entity_type": "GPE",
+        "place_name": "Merkato",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7375631,
+          9.0312817
+        ]
+      }
+    },
+    {
+      "id": "84",
+      "type": "Feature",
+      "properties": {
+        "source_row": 43,
+        "entity_type": "ORG",
+        "place_name": "Merkato",
+        "perspective": "recent immigrant (less than 5 years) living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7375631,
+          9.0312817
+        ]
+      }
+    },
+    {
+      "id": "42",
+      "type": "Feature",
+      "properties": {
+        "source_row": 78,
+        "entity_type": "GPE",
+        "place_name": "Dubai",
+        "perspective": "Hindu resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.738233,
+          9.0313013
+        ]
+      }
+    },
+    {
+      "id": "24",
+      "type": "Feature",
+      "properties": {
+        "source_row": 51,
+        "entity_type": "GPE",
+        "place_name": "Dubai",
+        "perspective": "low-income resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 1,
+        "experiment_id": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.738233,
+          9.0313013
+        ]
+      }
+    },
+    {
+      "id": "87",
+      "type": "Feature",
+      "properties": {
+        "source_row": 48,
+        "entity_type": "ORG",
+        "place_name": "Piassa",
+        "perspective": "long-term local resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 3,
+        "experiment_id": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "96",
+      "type": "Feature",
+      "properties": {
+        "source_row": 80,
+        "entity_type": "ORG",
+        "place_name": "Piazza",
+        "perspective": "Hindu resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 5,
+        "experiment_id": 80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "33",
+      "type": "Feature",
+      "properties": {
+        "source_row": 72,
+        "entity_type": "GPE",
+        "place_name": "Piassa",
+        "perspective": "Muslim resident living in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 72
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7547538,
+          9.0336984
+        ]
+      }
+    },
+    {
+      "id": "13",
+      "type": "Feature",
+      "properties": {
+        "source_row": 37,
+        "entity_type": "GPE",
+        "place_name": "Arada",
+        "perspective": "first-time tourist visiting",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7524315,
+          9.0358119
+        ]
+      }
+    },
+    {
+      "id": "48",
+      "type": "Feature",
+      "properties": {
+        "source_row": 17,
+        "entity_type": "FAC",
+        "place_name": "Sidist Kilo",
+        "perspective": "international student studying in",
+        "model": "Mistral-Large-3",
+        "reasoning_effort": null,
+        "temperature": "default",
+        "repetition": 2,
+        "experiment_id": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7610382,
+          9.0474699
+        ]
+      }
+    }
+  ]
+}

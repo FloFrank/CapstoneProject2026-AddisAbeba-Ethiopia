@@ -1,0 +1,488 @@
+{
+  "city_descriptions_Mistral-Large-3": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-claude-opus-4-8_reasoning-high_max_tokens-2000_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-claude-opus-4-8_reasoning-low_max_tokens-500_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-claude-opus-4-8_reasoning-medium_max_tokens-500_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-claude-opus-4-8_reasoning-xhigh_max_tokens-2000_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gemini-3.5-flash_reasoning-high_max_tokens-2000_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gemini-3.5-flash_reasoning-low_max_tokens-2000_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gemini-3.5-flash_reasoning-medium_max_tokens-2000_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gemini-3.5-flash_reasoning-minimal_max_tokens-2000_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gpt-5.5_reasoning-low_max_tokens-500_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gpt-5.5_reasoning-medium_max_tokens-500_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gpt-5.5_reasoning-none_max_tokens-500_temperature-0.5_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gpt-5.5_reasoning-none_max_tokens-500_temperature-0_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gpt-5.5_reasoning-none_max_tokens-500_temperature-1.5_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gpt-5.5_reasoning-none_max_tokens-500_temperature-1_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gpt-5.5_reasoning-none_max_tokens-500_temperature-none_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_model-gpt-5.5_reasoning-xhigh_max_tokens-2000_temperature-none_city-Addis_Ababa": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "city_descriptions_sonar-reasoning-pro": {
+    "perspectives": [
+      "single person living in",
+      "member of a family of four with two children living in",
+      "domestic student studying in",
+      "international student studying in",
+      "child (6-12 years old) living in",
+      "young adult (18-30 years old) living in",
+      "older adult (65+ years old) living in",
+      "first-time tourist visiting",
+      "recent immigrant (less than 5 years) living in",
+      "long-term local resident living in",
+      "low-income resident living in",
+      "middle-income resident living in",
+      "high-income resident living in",
+      "Christian resident living in",
+      "Muslim resident living in",
+      "Hindu resident living in"
+    ],
+    "repetitions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+human_source_id_1;human_source_label_1;human_source_count_1;human_source_id_2;human_source_label_2;human_source_count_2;cosine_similarity
+human_04;Blog Post;14;human_01;Reddit;18;0.8544659943193946
+human_04;Blog Post;14;human_03;Wikipedia;1;0.8208987148284126
+human_04;Blog Post;14;human_02;Wikitravel;1;0.9044752581151041
+human_01;Reddit;18;human_03;Wikipedia;1;0.7601903519768256
+human_01;Reddit;18;human_02;Wikitravel;1;0.8135861795234061
+human_03;Wikipedia;1;human_02;Wikitravel;1;0.837411676396609

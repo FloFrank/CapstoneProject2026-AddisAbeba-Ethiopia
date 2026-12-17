@@ -1,0 +1,13 @@
+category;tag_1;tag_2;source_count_1;source_count_2;entity_count_1;entity_count_2;intersection_count;union_count;jaccard
+place_names;Blog Post;Reddit;14;18;212;281;31;462;0.0670995670995671
+place_names;Blog Post;Wikipedia;14;1;212;254;36;430;0.08372093023255814
+place_names;Blog Post;Wikitravel;14;1;212;384;48;548;0.08759124087591241
+place_names;Reddit;Wikipedia;18;1;281;254;26;509;0.05108055009823183
+place_names;Reddit;Wikitravel;18;1;281;384;44;621;0.07085346215780998
+place_names;Wikipedia;Wikitravel;1;1;254;384;49;589;0.0831918505942275
+named_entities;Blog Post;Reddit;14;18;490;743;86;1147;0.07497820401046207
+named_entities;Blog Post;Wikipedia;14;1;490;743;83;1150;0.07217391304347825
+named_entities;Blog Post;Wikitravel;14;1;490;1062;101;1451;0.06960716747070986
+named_entities;Reddit;Wikipedia;18;1;743;743;89;1397;0.06370794559770938
+named_entities;Reddit;Wikitravel;18;1;743;1062;102;1703;0.05989430416911333
+named_entities;Wikipedia;Wikitravel;1;1;743;1062;117;1688;0.0693127962085308
