@@ -103,4 +103,4 @@ Spatial analyses use the Nominatim geocoder and basemap tiles, so they require a
 
 The repository includes collected source material and generated descriptions. Respect the original websites' terms and the rights of authors when reusing or redistributing those materials. AI-generated descriptions are model outputs, not evidence of actual residents' experiences. Similarity scores and heatmaps reflect the project's selected data, entity extraction, geocoding, and analysis methods; they should not be interpreted as a complete or unbiased representation of the city.
 
-No project license is currently specified. Add a license before reusing or redistributing the project code.
+
