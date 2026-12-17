@@ -2,6 +2,11 @@
 
 This repository contains the code, source material, generated descriptions, and analysis results for the 2026 capstone project at the Master programm spatial data sience and geo communication course about how Addis Ababa is represented in human-written and AI-generated texts.
 
+[![Python](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)](#getting-started)
+[![NLP](https://img.shields.io/badge/Analysis-NLP-6A5ACD)](#what-the-project-does)
+[![Spatial analysis](https://img.shields.io/badge/Analysis-Spatial-2E8B57)](#what-the-project-does)
+[![LLM analysis](https://img.shields.io/badge/AI-LLM%20analysis-8A2BE2)](#what-the-project-does)
+
 The project compares descriptions written by people with descriptions generated from different resident and visitor perspectives. It studies both **semantic signatures** (which themes, places, and named entities recur) and **spatial signatures** (where named places are located and how they are distributed across the city).
 
 ## What the project does
