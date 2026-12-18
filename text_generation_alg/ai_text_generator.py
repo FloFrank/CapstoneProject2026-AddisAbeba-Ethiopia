@@ -54,7 +54,7 @@ def get_headers() -> dict:
 
 
 MODEL_NAME = "gpt-5.5"
-REASONING_EFFORT = "medium"
+REASONING_EFFORT = "high"
 MAX_TOKENS = 1000
 TEMPERATURE = "none"
 CITY_NAME = "Addis Ababa"
